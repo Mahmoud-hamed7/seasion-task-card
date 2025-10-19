@@ -1,0 +1,172 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Titillium Web", sans-serif;
+  text-decoration: none;
+  list-style: none;
+  /* background-color: gainsboro;/ */
+}
+
+/* global style */
+.w-100 {
+  width: 100%;
+}
+.w-50 {
+  width: 48%;
+}
+.w-30 {
+  width: 30%;
+}
+.w-20 {
+  width: 20%;
+}
+.w-25 {
+  width: 25%;
+}
+.text-white {
+  color: white;
+}
+.padding {
+  padding: 2%;
+}
+.margin-side {
+  margin: 0 2%;
+}
+.margin-top {
+  margin-top: 4% !important;
+}
+.a-s-end {
+  align-self: flex-end;
+}
+.btn-rounded {
+  border-radius: 20px;
+  outline: none;
+  border: none;
+  /* border: 2px solid white; */
+}
+.btn {
+  background-color: violet;
+  width: 120px;
+  height: 40px;
+}
+
+.d-flex {
+  display: flex;
+}
+.a-i-center {
+  align-items: center;
+}
+.j-c-between {
+  justify-content: space-between;
+}
+
+.j-c-center {
+  justify-content: center;
+}
+.j-c-around {
+  justify-content: space-around;
+}
+.j-c-end {
+  justify-content: end;
+}
+.text-center {
+  text-align: center;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+}
+
+.bg-red {
+  background-color: red;
+}
+.f-20 {
+  font-size: 20px;
+}
+
+.f-40 {
+  font-size: 40px;
+}
+
+/* custom style */
+.card {
+  /* background-color: aliceblue; */
+  width: 20%;
+  margin: 10%;
+  perspective: 1000px;
+}
+
+.card-body {
+  height: 450px;
+  /* background-color: red; */
+  position: relative;
+  transform-style: preserve-3d;
+  transition: 2s;
+}
+.card-front {
+  position: relative;
+  height: 100%;
+  /* transform: rotateY('180deg'); */
+  /* backface-visibility: hidden; */
+}
+.card-front img {
+  height: 100%;
+}
+.card-front-text {
+  position: absolute;
+  bottom: 5%;
+}
+
+.card-front-text i {
+  color: rgb(76, 126, 128);
+  font-size: 18px;
+  width: 25px;
+  /* margin-top: 1%; */
+  padding: 2%;
+  text-align: center;
+  height: 25px;
+  border-radius: 50%;
+  border: 2px solid rgb(70, 101, 102);
+}
+
+.card-back {
+  background-color: rgb(164, 168, 168);
+  /* width: 5px; */
+  height: 100%;
+  border-radius: 5%;
+  position: absolute;
+  top: 0;
+  transform: rotateY(180deg);
+  backface-visibility: hidden;
+}
+.card-back-icon {
+  /* padding: 15%; */
+}
+
+.card-back-icon i {
+  margin-left: 10%;
+  color: rgb(76, 126, 128);
+  font-size: 18px;
+  width: 25px;
+  /* margin-top: 1%; */
+  padding: 2%;
+  text-align: center;
+  height: 25px;
+  border-radius: 50%;
+  border: 2px solid rgb(70, 101, 102);
+}
+
+.card:hover .card-body {
+  transform: rotateY(180deg);
+}
+
+.card-back-icon:hover {
+padding: 2%;
+background-color: cadetblue;
+}    
+
+
+.card-back-icon:hover i{
+display: none;
+}
